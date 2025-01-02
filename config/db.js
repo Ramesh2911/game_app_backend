@@ -1,5 +1,7 @@
 import mysql from 'mysql2/promise';
 import dotenv from 'dotenv';
+
+
 dotenv.config();
 
 let con;
@@ -20,4 +22,3 @@ try {
    console.error("Error creating database connection pool:", error);
 }
 
-export default con;
